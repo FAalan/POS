@@ -1,0 +1,33 @@
+# Dependencias instaladas localmente (se reinstalan dentro del contenedor)
+node_modules/
+
+# Base de datos local de desarrollo (se monta como volumen en Docker)
+pos.db
+*.db
+*.sqlite
+
+# Carpeta de imágenes subidas (se monta como volumen en Docker)
+uploads/
+
+# Archivos de migración de desarrollo que no van a producción
+migrate_*.js
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variables de entorno locales
+.env
+.env.*
+
+# Git
+.git
+.gitignore
+
+# Editores
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
